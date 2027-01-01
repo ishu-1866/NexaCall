@@ -1,0 +1,55 @@
+.meetVideoContainer{
+    position: relative;
+    height: 100vh;
+    background-color: rgb(26, 87, 86);
+}
+
+.meetUserVideo{
+    position: absolute;
+    margin:20px;
+    bottom: 10vh;
+    height: 20vh;
+    width :auto;
+    left: 0;
+    border-radius: 20px;
+}
+.conferenceView{
+   display: flex;
+    padding: 10px;
+    gap: 10px;
+
+}
+.conferenceView  video{
+    width: 40vw;
+    height :50vh;
+     min-width:30vw;
+    border-radius : 20px;
+}
+.btnContainer{
+   position: absolute;
+    width: 100vw;
+    bottom: 0;
+    text-align: center;
+}
+.btnContainer svg{
+ font-size:5 rem;
+}
+.chatRoom{
+    position: absolute;
+    height: 98vh;
+    width : 30vw;
+    background-color: rgb(226, 235, 243);
+    border:3px solid rgb(2, 29, 56);;
+    
+padding-inline: 20px;
+right:0;
+border-radius: 10px;
+}
+.chatContainer{
+    position: relative;
+    height: 100%;
+}
+.chattingArea{
+    position : absolute;
+    bottom: 10px;
+}

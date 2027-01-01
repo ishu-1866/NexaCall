@@ -1,0 +1,99 @@
+.LandingPage{
+  width : 100vw;
+  height : 100vh;
+  background: url("/public/images/background.jpg");
+  background-repeat: none;
+  background-size: cover;
+}
+
+.LandingPage nav{
+  color:rgb(234, 245, 244);
+ padding: 5%;
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+ font-family: 'Times New Roman', Times, serif;
+}
+.LandingPage nav h2{
+font-style: oblique;
+  font-size: 5rem;
+}
+.LandingPage nav .navList{
+font-size: 2rem;
+  display:flex;
+  gap: 2rem;
+  cursor : pointer;
+}
+.landingCont{
+  font-size: medium;
+  font-weight: 100;
+  padding: 5%;
+  /* text-shadow: offset-x offset-y blur-radius currentColor; */
+   text-shadow:
+    1px 1px 2px black,
+    0 0 1em blue,
+    0 0 0.2em blue;
+  color: white;
+  font:
+    1.5em "Georgia",
+    serif;
+    display: flex;
+   justify-content: space-between;
+  padding-inline: 2rem;
+  line-height: 60px;
+  
+}
+img{
+  height:50vh;
+  width:25vw;
+}
+
+.btn a{
+  color:rgb(166, 223, 204);
+  background-color: rgb(6, 6, 20);
+  border-radius: 10%;
+  text-decoration: none;
+   width: 80%;
+   height: 60%;
+  margin-bottom: 5px;
+  border: 2px solid #041d16 ;
+}
+.navBar{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-inline: 20px;
+  text-align: center;
+  background-color:#e1facc;
+}
+
+.meetContainer {
+  display: flex;
+  padding-inline: 20px;
+  height: 80vh;
+  gap: 10vw;
+  justify-content: center;
+  background-color: rgb(219, 255, 136);
+}
+
+
+
+.leftPanel {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  padding :20px;
+  
+
+}
+
+.rightPanel {
+  display: flex;
+  align-items: center;
+}
+
+.rightPanel > img {
+  width: 30vw;
+  height: auto;
+  border-radius: 20px;
+}
